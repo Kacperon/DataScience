@@ -4,7 +4,7 @@
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install numpy pandas scikit-learn torch joblib tqdm pyarrow scipy
+pip install numpy pandas scikit-learn joblib tqdm pyarrow scipy
 python -m nick_moderator.try_nick
 ```
 
